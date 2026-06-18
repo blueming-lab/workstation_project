@@ -7,7 +7,7 @@ function createPrismaClient() {
   const dbPath = dbUrl.replace(/^file:/, '')
   const resolvedPath = path.isAbsolute(dbPath)
     ? dbPath
-    : path.resolve(process.cwd(), dbPath)
+    : path.resolve(/* turbopackIgnore: true */ process.cwd(), dbPath)
   const adapter = new PrismaBetterSqlite3({ url: resolvedPath })
   return new PrismaClient({ adapter })
 }
