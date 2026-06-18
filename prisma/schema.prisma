@@ -4,6 +4,7 @@ generator client {
 
 datasource db {
   provider = "sqlite"
+  // url is supplied by prisma.config.ts (Prisma 7 external configuration)
 }
 
 model User {

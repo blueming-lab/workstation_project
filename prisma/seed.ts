@@ -13,6 +13,7 @@ const adapter = new PrismaBetterSqlite3({ url: resolvedPath })
 const prisma = new PrismaClient({ adapter })
 
 async function main() {
+  // Dev seed only — change before any real deployment
   const password = await bcrypt.hash('admin1234', 10)
   await prisma.user.upsert({
     where: { email: 'admin@example.com' },

@@ -3,6 +3,7 @@ import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { useRouter } from 'next/navigation'
+import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import {
   Form,
@@ -100,9 +101,9 @@ export default function SignUpPage() {
         </Form>
         <p className="text-center text-sm text-muted-foreground">
           Already have an account?{' '}
-          <a href="/sign-in" className="underline">
+          <Link href="/sign-in" className="underline">
             Sign in
-          </a>
+          </Link>
         </p>
       </div>
     </div>

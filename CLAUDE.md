@@ -42,6 +42,8 @@ See `.env.local.example`. `AUTH_SECRET` is required — generate with `openssl r
 - `useSession()` / `signIn()` / `signOut()` — Client Components only (import from `next-auth/react`)
 - Protected pages: place under `src/app/(protected)/` — the layout calls `auth()` and redirects to `/sign-in` if no session
 
+**Self-registration:** `POST /api/auth/register` is open — anyone who can reach the server can create a MEMBER account. This is intentional for the skeleton. Gate or remove registration before deploying to a shared environment.
+
 ## Tests
 
 ```bash
