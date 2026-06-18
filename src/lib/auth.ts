@@ -41,7 +41,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       return token
     },
     session({ session, token }) {
-      if (session.user) session.user.role = token.role as string
+      if (session.user) session.user.role = (token.role ?? 'MEMBER') as string
       return session
     },
   },
